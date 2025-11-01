@@ -7,7 +7,7 @@ class PSSMultimodalDataset(PSSDataset):
     def __init__(
         self,
         root_dir,
-        # -- Textua Embedding Model
+        # -- Textual Embedding Model
         embedding_model,
         emb_feature_dim,
         precompute_emb,
